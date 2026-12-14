@@ -10,6 +10,7 @@ Sheng Ao<sup>1,2</sup> Siqi Shen<sup>1,2</sup> Chenglu Wen<sup>1,2</sup> Cheng W
 <sup>2</sup> Key Laboratory of Multimedia Trusted Perception and Efficient Computing, Ministry of Education of China, Xiamen University<br>
 <sup>3</sup> University of Bristol<br>
 
+[![arXiv](https://img.shields.io/badge/arXiv-2612.05240-B31B1B?style=flat-square)](https://arxiv.org/abs/2612.05240)
 [![Datasets](https://img.shields.io/badge/Datasets-NCLT%20%7C%20Oxford-6B91C9?style=flat-square)](#-datasets--preprocessing)
 [![License](https://img.shields.io/badge/License-Apache--2.0-7EAA92?style=flat-square)](LICENSE)
 [![Weights](https://img.shields.io/badge/Weights-Google%20Drive-4285F4?style=flat-square)](https://drive.google.com/drive/u/1/folders/1oEUeej_ZE8GJgOvaW2_z_IK1W1VqC55r)
@@ -21,7 +22,11 @@ Sheng Ao<sup>1,2</sup> Siqi Shen<sup>1,2</sup> Chenglu Wen<sup>1,2</sup> Cheng W
 
 ## 📌 Overview
 
-**VeLoc** estimates the 6-DoF pose of a LiDAR scan without maintaining an explicit reference scan map at inference time. It learns a conditional velocity field for few-step pose refinement, while **SPAR** (*Scan-Pose Alignment Reliability Estimator*) evaluates whether a predicted pose is compatible with the observed scan.
+> **TL;DR:**
+> - **Task:** *"I've been here before, now I'm here again — where am I?"* (map-free 6-DoF LiDAR localization).
+> - **Contributions:** (1) **Accelerated inference** via few-step conditional flow-matching pose refinement (**VeLoc**), and (2) **Outlier detection** via scan–pose alignment reliability estimation (**SPAR**).
+
+**VeLoc** estimates the 6-DoF pose of a LiDAR scan without maintaining an explicit reference scan map at inference time. It learns a conditional velocity field for few-step pose refinement, while **SPAR** (*Scan-Pose Alignment Reliability Estimator*) evaluates whether a predicted pose is compatible with the observed scan. ([[arXiv](https://arxiv.org/abs/2612.05240)])
 
 
 <table>
